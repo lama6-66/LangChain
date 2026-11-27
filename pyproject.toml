@@ -11,8 +11,10 @@ dependencies = [
     "black>=26.10.1",
     "isort>=9.0.2",
     "langchain>=1.4.6",
+    "langchain-google-genai>=4.4.2",
     "langchain-openai>=1.7.2",
     "python-dotenv>=1.2.4",
+    "truststore>=0.10.5",
 ]
 
 [project.scripts]
